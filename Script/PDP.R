@@ -87,3 +87,21 @@ ggplot(hourly_data, aes(x=hour, fill=spp)) + geom_bar(position="dodge") +
        x="Hour of Day",
        y="Number of Observations",
        fill="Species")
+
+# Five-number summary for all observations
+summary(clean_data$num)
+
+# Summary statistics separated by species
+species_summary <- clean_data %>%
+  group_by(spp) %>%
+  summarise(
+    observations = n(),
+    minimum = min(num),
+    Q1 = quantile(num, 0.25),
+    median = median(num),
+    Q3 = quantile(num, 0.75),
+    maximum = max(num),
+    mean = mean(num)
+  )
+
+species_summary
