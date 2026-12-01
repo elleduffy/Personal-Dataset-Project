@@ -77,6 +77,14 @@ Figure 2 compares the number of recorded observations for each species across di
 
 Overall, the hourly distribution suggests that road-crossing observations for all three species were concentrated during nighttime hours, particularly between 9 PM and midnight. However, these patterns describe the timing of recorded observations rather than necessarily representing the full daily activity patterns of each species. Differences in survey schedules and sampling effort may have also influenced the results.
 
+## Summary Statistics: Number of Individuals Observed
+
+In addition to examining the seasonal and daily observation patterns, I calculated summary statistics for the number of individuals recorded in each observation (`num`). Across all 706 observations, the five number summary was: minimum = 1, first quartile = 1, median = 1, third quartile = 2, and maximum = 15. The mean number of individuals per observation was approximately 1.92.
+
+These results indicate that most observations contained relatively few individuals, with approximately 75% of observations recording 2 or fewer individuals. However, some observations contained larger groups, with the maximum reaching 15 individuals.
+
+I also compared these statistics across the three species. *Hyla intermedia* had the highest average number of individuals per observation (2.13), followed closely by *Pelophylax synkl. esculentus* (2.07). *Bufotes viridis* had the lowest average number of individuals per observation (1.17). So although *Pelophylax synkl. esculentus* had the greatest number of observation records, the average number of individuals recorded per observation was similar for *Pelophylax synkl. esculentus* and *Hyla intermedia*. This demonstrates that observation frequency and the number of individuals recorded in each observation do not necessarily follow the same pattern.
+
 ## Conclusion
 
 This analysis revealed several similarities and differences in the seasonal and daily distributions of recorded observations among the three amphibian species. All three species had their highest monthly observation counts in June, followed by a decline in July. Their hourly distributions were also concentrated during nighttime hours, particularly between 9 PM and midnight. *Pelophylax synkl. esculentus* and *Hyla intermedia* had their highest hourly observation counts around 10 PM, while *Bufotes viridis* observation counts peaked around 11 PM.
