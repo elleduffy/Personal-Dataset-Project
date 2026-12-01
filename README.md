@@ -45,13 +45,35 @@ After cleaning, I reviewed the dataset for missing values and duplicate observat
 
 The visualization above displays the number of recorded amphibian observations across four months (April-July), separated by species. I used a grouped bar chart to compare monthly observation frequencies for *Pelophylax synkl. esculentus*, *Hyla intermedia*, and *Bufotes viridis*; this allowed me to examine differences in seasonal observation patterns among the three species.
 
-A few patterns stand out:
-1. June Observation Peak: All three species reach their highest recorded observation counts in June. This suggests that June was the month with the greatest number of recorded observations across the three species during the study period.
-2. Differences Between Species: *Pelophylax synkl. esculentus* consistently has the most recorded observations across all four months, while *Bufotes viridis* consistently has the least recorded observations. However, these differences do not necessarily indicate differences in activity or population size, since the dataset does not account for the relative population sizes of each species.
-3. Decline in July Observations: All three species experience a decrease in recorded observations from June to July. This decline is particularly drastic for *Bufotes viridis*, suggesting that its recorded observations were concentrated more heavily in the earlier summer months.
-4. Low Observation Counts in April: April has very few observations across all three species compared to May and June. This indicates that most recorded observations occurred later in the monitored spring and summer period.
+**A few patterns stand out:**
+
+**1. June observation peak:** All three species reach their highest recorded observation counts in June. This suggests that June was the month with the greatest number of recorded observations across the three species during the study period.
+
+**2. Differences between species:** *Pelophylax synkl. esculentus* consistently has the most recorded observations across all four months, while *Bufotes viridis* consistently has the least recorded observations. However, these differences do not necessarily indicate differences in activity or population size, since the dataset does not account for the relative population sizes of each species.
+
+**3. Decline in July observations:** All three species experience a decrease in recorded observations from June to July. This decline is particularly drastic for *Bufotes viridis*, suggesting that its recorded observations were concentrated more heavily in the earlier summer months.
+
+**4. Low observation counts in April:** April has very few observations across all three species compared to May and June. This indicates that most recorded observations occurred later in the monitored spring and summer period.
 
 Overall, the visualization suggests that recorded amphibian observations were heavily concentrated in May and June, with June representing the peak month for all three species. Although the species all seem to exhibit similar seasonal patterns, differences in observation frequency may reflect differences in population size or detectability rather than actual differences in activity.
+
+### Daily Distribution of Amphibian Observations
+
+![Daily Distribution of Amphibian Observations](Figures/hourly_observations.png)
+
+This visualization compares the number of recorded observations for each species across different hours of the day.
+
+**A few patterns stand out:**
+
+**1. Most observations occurred at night.** Across all three species, observations were concentration between 9PM and midnight, with very few obseravtions during the daytime. This suggests that the recorded road-crossing observations were primarily associated with nighttime hours.
+
+**2. All three species had their highest observation counts during the late evening.** *Pelophylax synkl. esculentus* and *Hyla intermedia* had their highest counts around 10PM, while *Bufotes viridis* had its highest count around 11PM.
+
+**3. *Pelophylax synkl. esculentus* had the greatest number of observations.** This species had substantially more recorded observations than the other two species, particulatly at 10PM and 11PM.
+
+**4. The species showed some differences in their hourly distributions.** Although all three species were most frequently observed during the late evening, their observation counts varied somewhat between 11PM and midnight. For example, *Bufotes viridis* had relatively more observations at 11PM than at 10PM.
+
+Overall, the hourly distribution suggest that rode-crossing observations for all three species were concentrated during nighttime hours, particularly between 9PM and midnight. However, these patterns describe the timing of recorded observations rather than necessarily representing the full daily activity patters of each species. Differences in survey schedules and sampling efforts may have also influenced the results.
 
 ## Conclusion
 
