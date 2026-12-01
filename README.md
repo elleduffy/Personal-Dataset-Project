@@ -75,7 +75,7 @@ Figure 2 compares the number of recorded observations for each species across di
 
 **4. The species showed some differences in their hourly distributions.** Although all three species were most frequently observed during the late evening, their observation counts varied somewhat between 11 PM and midnight. For example, *Bufotes viridis* had relatively more observations at 11 PM than at 10 PM.
 
-Overall, the hourly distribution suggests that road-crossing observations for all three species were concentrated during nighttime hours, particularly between 9 PM and midnight. However, these patterns describe the timing of recorded observations rather than necessarily representing the full daily activity patterns of each species. Differences in survey schedules and sampling effort may have also influenced the results.
+Overall, the hourly distribution suggests that road-crossing observations for all three species were concentrated during nighttime hours, particularly between 9 PM and 1 AM. However, these patterns describe the timing of recorded observations rather than necessarily representing the full daily activity patterns of each species. Differences in survey schedules and sampling effort may have also influenced the results.
 
 ## Summary Statistics: Number of Individuals Observed
 
@@ -83,11 +83,11 @@ In addition to examining the seasonal and daily observation patterns, I calculat
 
 These results indicate that most observations contained relatively few individuals, with approximately 75% of observations recording 2 or fewer individuals. However, some observations contained larger groups, with the maximum reaching 15 individuals.
 
-I also compared these statistics across the three species. *Hyla intermedia* had the highest average number of individuals per observation (2.13), followed closely by *Pelophylax synkl. esculentus* (2.07). *Bufotes viridis* had the lowest average number of individuals per observation (1.17). So although *Pelophylax synkl. esculentus* had the greatest number of observation records, the average number of individuals recorded per observation was similar for *Pelophylax synkl. esculentus* and *Hyla intermedia*. This demonstrates that observation frequency and the number of individuals recorded in each observation do not necessarily follow the same pattern.
+I also compared these statistics across the three species. *Hyla intermedia* had the highest average number of individuals per observation (2.13), followed closely by *Pelophylax synkl. esculentus* (2.07). *Bufotes viridis* had the lowest average number of individuals per observation (1.17). Although *Pelophylax synkl. esculentus* had the greatest number of observation records, the average number of individuals recorded per observation was similar for *Pelophylax synkl. esculentus* and *Hyla intermedia*. This demonstrates that observation frequency and the number of individuals recorded in each observation do not necessarily follow the same pattern.
 
 ## Conclusion
 
-This analysis revealed several similarities and differences in the seasonal and daily distributions of recorded observations among the three amphibian species. All three species had their highest monthly observation counts in June, followed by a decline in July. Their hourly distributions were also concentrated during nighttime hours, particularly between 9 PM and midnight. *Pelophylax synkl. esculentus* and *Hyla intermedia* had their highest hourly observation counts around 10 PM, while *Bufotes viridis* observation counts peaked around 11 PM.
+This analysis revealed several similarities and differences in the seasonal and daily distributions of recorded observations among the three amphibian species. All three species had their highest monthly observation counts in June, followed by a decline in July. Their hourly distributions were also concentrated during nighttime hours, particularly between 9 PM and 1 AM. *Pelophylax synkl. esculentus* and *Hyla intermedia* had their highest hourly observation counts around 10 PM, while *Bufotes viridis* observation counts peaked around 11 PM.
 
 Although the three species shared these general patterns, differences in observation frequency were also apparent. *Pelophylax synkl. esculentus* consistently had the greatest number of recorded observations across both monthly and hourly distributions.
 
