@@ -4,7 +4,7 @@
 
 This project investigates seasonal and daily patterns in amphibian road-crossing observations in northern Italy. I was interested in exploring how different amphibian species vary in their recorded activity throughout the spring and summer months, as well as whether they exhibit different daily activity patterns.
 
-Using observational data collected during 2021 and 2022, I focused on three amphibian species: *Pelophylax synkl. esculentus*, *Hyla intermedia*, and *Bufotes viridis*. By comparing observations across months and times of day, I hope to identify similarities and differences in the seasonal and daily patterns of these species.
+Using observational data collected during 2021 and 2022, I focused on three amphibian species: *Pelophylax synkl. esculentus*, *Hyla intermedia*, and *Bufotes viridis*. By comparing observations across months and times of day, I aimed to identify similarities and differences in the seasonal and daily patterns of these species.
 
 ## Research Question
 
@@ -67,15 +67,15 @@ Figure 2 compares the number of recorded observations for each species across di
 
 **A few patterns stand out:**
 
-**1. Most observations occurred at night.** Across all three species, observations were concentrated between 9 PM and midnight, with very few observations during the daytime. This suggests that the recorded road-crossing observations were primarily associated with nighttime hours.
+**1. Most observations occurred at night.** Across all three species, observations were concentrated between 9 PM and 1 AM, with very few observations during the daytime. This suggests that the recorded road-crossing observations were primarily associated with nighttime hours.
 
 **2. All three species had their highest observation counts during the late evening.** *Pelophylax synkl. esculentus* and *Hyla intermedia* had their highest counts around 10 PM, while *Bufotes viridis* had its highest count around 11 PM.
 
-**3. *Pelophylax synkl. esculentus* had the greatest number of observations.** This species had substantially more recorded observations than the other two species, particulatly at 10 PM and 11 PM.
+**3. *Pelophylax synkl. esculentus* had the greatest number of observations.** This species had substantially more recorded observations than the other two species, particularly at 10 PM and 11 PM.
 
 **4. The species showed some differences in their hourly distributions.** Although all three species were most frequently observed during the late evening, their observation counts varied somewhat between 11 PM and midnight. For example, *Bufotes viridis* had relatively more observations at 11 PM than at 10 PM.
 
-Overall, the hourly distribution suggests that road-crossing observations for all three species were concentrated during nighttime hours, particularly between 9 PM and midnight. However, these patterns describe the timing of recorded observations rather than necessarily representing the full daily activity patterns of each species. Differences in survey schedules and sampling efforts may have also influenced the results.
+Overall, the hourly distribution suggests that road-crossing observations for all three species were concentrated during nighttime hours, particularly between 9 PM and midnight. However, these patterns describe the timing of recorded observations rather than necessarily representing the full daily activity patterns of each species. Differences in survey schedules and sampling effort may have also influenced the results.
 
 ## Conclusion
 
@@ -83,7 +83,7 @@ This analysis revealed several similarities and differences in the seasonal and 
 
 Although the three species shared these general patterns, differences in observation frequency were also apparent. *Pelophylax synkl. esculentus* consistently had the greatest number of recorded observations across both monthly and hourly distributions.
 
-However, observation counts alone cannot establish whether one species is more active than another or whether its population is larger. Differences in population size, detectability, and survey effort may all influence the number of recorded observations. Additional information about population sizes and sampling efforts would be necessary to further investigate these patterns. Further investigation of observation times could also provide a better understanding of how daily activity patterns differ among the three species.
+However, observation counts alone cannot establish whether one species is more active than another or whether its population is larger. Differences in population size, detectability, and survey effort may all influence the number of recorded observations. Additional information about population sizes and sampling effort would be necessary to further investigate these patterns.
 
 ## Citations
 
