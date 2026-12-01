@@ -62,7 +62,7 @@ colSums(is.na(clean_data))
 
 # Exporting Clean CSV
 
-write_csv(clean_data, "occurencedata_clean.csv")
+write_csv(clean_data, "Data/occurencedata_clean.csv")
 
 # Creating Monthly Occurences Graph
 
