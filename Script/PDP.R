@@ -2,7 +2,7 @@
 
 library("tidyverse")
 library("ggplot2")
-raw_data <- read_csv("occurencedata.csv")
+raw_data <- read_csv("Data/occurencedata.csv")
 
 # Visualizing the Raw Data
 
@@ -74,5 +74,16 @@ clean_data$month_name <- factor(
 ggplot(clean_data, aes(x=month_name, fill=spp)) + geom_bar(position="dodge") + 
   labs(title="Amphibian Observation Distribution Across Monitored Months",
        x="Month",
+       y="Number of Observations",
+       fill="Species")
+
+# Creating Hourly Observations Graph
+
+hourly_data <- clean_data %>%
+  mutate(hour = str_sub(time, 1, 2))
+
+ggplot(hourly_data, aes(x=hour, fill=spp)) + geom_bar(position="dodge") + 
+  labs(title="Amphibian Observation Distribution by Time of Day",
+       x="Hour of Day",
        y="Number of Observations",
        fill="Species")
