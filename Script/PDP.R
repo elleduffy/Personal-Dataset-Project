@@ -1,10 +1,10 @@
-# Loading Packages and Data
+# Loading Packages & Data
 
 library("tidyverse")
 library("ggplot2")
 raw_data <- read_csv("Data/occurencedata.csv")
 
-# Visualizing the Raw Data
+# Visualizing Raw Data
 
 sum(duplicated(raw_data))
 unique(raw_data$spp)
@@ -12,7 +12,7 @@ unique(raw_data$month)
 unique(raw_data$year)
 colSums(is.na(raw_data))
 
-# Cleaning Time and Date Data
+# Cleaning Time & Date Data
 
 clean_data <- raw_data %>%
   mutate(date=as.Date(date, format="%d/%m/%Y")) %>%
@@ -39,8 +39,6 @@ clean_data <- clean_data %>%
 clean_data <- clean_data %>%
   filter(lat >= 40 & lat <= 50) %>%
   filter(lon >= 8 & lon <= 10)
-
-# note: got rid of two rows where lat was 4.52
 
 # Formatting Species Names
 
